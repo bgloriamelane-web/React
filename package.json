@@ -1,0 +1,13 @@
+{
+  "name": "google-keep-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix keep",
+    "build": "npm run build --prefix keep",
+    "lint": "npm run lint --prefix keep",
+    "preview": "npm run preview --prefix keep"
+  },
+  "dependencies": {
+    "firebase": "^12.10.0"
+  }
+}
